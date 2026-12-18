@@ -3,8 +3,8 @@ module github.com/sunshineplan/node
 go 1.25.0
 
 require (
-	github.com/antchfx/htmlquery v1.3.7
-	github.com/antchfx/xpath v1.3.9
+	github.com/antchfx/htmlquery v1.4.0
+	github.com/antchfx/xpath v1.4.0
 	github.com/ericchiang/css v1.4.0
 	golang.org/x/net v0.54.0
 )
